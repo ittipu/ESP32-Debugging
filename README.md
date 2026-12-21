@@ -6,7 +6,7 @@ Seven standalone sketches that teach you how to find out *why* your ESP32 misbeh
 
 > *"Don't guess. Read the evidence."*
 
-📺 **Video:** [https://youtu.be/2OVS-jecivc]
+📺 **Video:** https://youtu.be/2OVS-jecivc
 📝 **Blog post:** https://iotbhai.io/chapter-17-esp32-debugging/
 📚 **Full playlist:** https://www.youtube.com/playlist?list=PL2NeaKs4fcMzFLZ_7MP8Pd75mSjpxnyXi
 
@@ -165,7 +165,7 @@ Reads raw `analogRead()` on GPIO 34 and prints the **min, max and spread** for t
 ### Part 4: The method
 
 **Experiment 7 · `Ch17_7_Minimal_Repro`** (ESP32 only)
-A larger sketch with a bug in it. Follow the `CUT 1` and `CUT 2` markers to remove code step by step until only the line that breaks is left. At boot it reports a problem from `printReport()`, caused by a division by zero. Set the `APPLY_FIX` switch to see it work.
+A larger sketch with a bug in it. Follow the `CUT 1` and `CUT 2` markers to remove code step by step until only the line that breaks is left. Press BOOT and it crashes at once in `printReport()`: a division by zero. Set the `APPLY_FIX` switch to see it work.
 
 **`Ch17_7b_Minimal_Repro_Cut`** is the finished result: the same bug in about 11 lines of code, small enough to post in a forum question or a GitHub issue.
 
